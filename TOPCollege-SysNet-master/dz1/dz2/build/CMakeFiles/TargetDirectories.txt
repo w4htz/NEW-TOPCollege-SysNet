@@ -1,0 +1,5 @@
+C:/Users/g16lz/OneDrive/Desktop/dz2/build/CMakeFiles/net_lib.dir
+C:/Users/g16lz/OneDrive/Desktop/dz2/build/CMakeFiles/server.dir
+C:/Users/g16lz/OneDrive/Desktop/dz2/build/CMakeFiles/client.dir
+C:/Users/g16lz/OneDrive/Desktop/dz2/build/CMakeFiles/edit_cache.dir
+C:/Users/g16lz/OneDrive/Desktop/dz2/build/CMakeFiles/rebuild_cache.dir
